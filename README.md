@@ -8,6 +8,8 @@ Full stack developer in Chonburi, Thailand, with ten years of shipping complete 
 
 **Portfolio (ไทย / English):** https://kittisakjitmon-tech.github.io
 
+Open to full stack roles and available to start immediately.
+
 ## What I'm working on
 
 **BOS** at KGH Logistics and Supply is a multi-tenant back office and point-of-sale platform for gas stations. I'm its sole developer. The source is private, and the [case study on my portfolio](https://kittisakjitmon-tech.github.io/#work) walks through the architecture.
